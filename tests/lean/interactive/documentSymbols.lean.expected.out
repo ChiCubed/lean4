@@ -1,5 +1,5 @@
 {"textDocument": {"uri": "file:///documentSymbols.lean"},
- "position": {"line": 23, "character": 2}}
+ "position": {"line": 29, "character": 2}}
 [{"selectionRange":
   {"start": {"line": 0, "character": 4}, "end": {"line": 0, "character": 5}},
   "range":
@@ -53,7 +53,7 @@
   {"start": {"line": 18, "character": 10},
    "end": {"line": 18, "character": 13}},
   "range":
-  {"start": {"line": 18, "character": 0}, "end": {"line": 25, "character": 0}},
+  {"start": {"line": 18, "character": 0}, "end": {"line": 31, "character": 0}},
   "name": "Bar",
   "kind": 3,
   "children":
@@ -80,4 +80,12 @@
     {"start": {"line": 22, "character": 0},
      "end": {"line": 22, "character": 31}},
     "name": "instance : Coe Nat Nat ",
+    "kind": 6},
+   {"selectionRange":
+    {"start": {"line": 28, "character": 4},
+     "end": {"line": 28, "character": 5}},
+    "range":
+    {"start": {"line": 28, "character": 0},
+     "end": {"line": 28, "character": 10}},
+    "name": "h",
     "kind": 6}]}]

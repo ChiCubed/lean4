@@ -22,4 +22,10 @@ def f := 6
 theorem g : True := True.intro
 instance : Coe Nat Nat := sorry
 
+-- verify that we skip `in` binders before declarations
+open Foo in
+variable (x : Nat) in
+omit x in include x in
+def h := x
+
 --^ textDocument/documentSymbol

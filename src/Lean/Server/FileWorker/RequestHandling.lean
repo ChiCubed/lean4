@@ -349,7 +349,10 @@ where
               popStack (n - entry.name.length) syms stack
         popStack (id.map (·.getId.getNumParts) |>.getD 1) syms stack
       | _ => do
-        unless stx.isOfKind ``Lean.Parser.Command.declaration do
+        let mut stx := stx
+        while stx.isOfKind ``«in» do
+          stx := stx.getArg 2
+        unless stx.isOfKind ``declaration do
           return ← toDocumentSymbols text stxs syms stack
         if let some stxRange := stx.getRange? then
           let (name, selection) := match stx with
